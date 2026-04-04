@@ -13,16 +13,6 @@ This project analyzes customer purchasing behavior using the Instacart dataset a
 - Bias analysis
 - Power BI dashboard
 
-## Final Model
-**Enhanced XGBoost**  
-Accuracy: **76.46%**
-
-## Key Insights
-- Loyal customers reorder more
-- Frequent shoppers are more likely to reorder
-- Early cart items are more likely to be reordered
-- Essential categories drive repeat purchases
-
 ## Tools
 Python, Scikit-learn, XGBoost, SHAP, Power BI
 
